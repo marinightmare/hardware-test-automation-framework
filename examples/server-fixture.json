@@ -1,0 +1,23 @@
+{
+  "cpu_model": "Synthetic Validation CPU",
+  "cpu_cores": 32,
+  "memory_gib": 128,
+  "memory_available_gib": 64,
+  "ecc_uncorrected": 0,
+  "pcie_count": 12,
+  "disk_total_gib": 930,
+  "disk_free_gib": 170,
+  "storage_health": "PASS",
+  "network_count": 2,
+  "network_carrier": true,
+  "bios_version": "Demo 4.2.1",
+  "firmware_vendor": "Demo Platform",
+  "temperature_c": 87,
+  "fan_rpm": null,
+  "uptime_s": 920,
+  "kernel_release": "6.8.0-demo",
+  "kernel_errors": 0,
+  "architecture": "x86_64",
+  "bmc_reachable": true,
+  "redfish_state": "Enabled"
+}

@@ -1,0 +1,175 @@
+{
+  "name": "Platform bring-up demo",
+  "cases": [
+    {
+      "id": "TC-001",
+      "name": "CPU detection",
+      "metric": "cpu_model",
+      "op": "contains",
+      "expected": "Validation",
+      "priority": "P1"
+    },
+    {
+      "id": "TC-002",
+      "name": "CPU core count",
+      "metric": "cpu_cores",
+      "op": "ge",
+      "expected": 16,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-003",
+      "name": "Memory capacity",
+      "metric": "memory_gib",
+      "op": "ge",
+      "expected": 64,
+      "priority": "P0"
+    },
+    {
+      "id": "TC-004",
+      "name": "Available memory",
+      "metric": "memory_available_gib",
+      "op": "ge",
+      "expected": 8,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-005",
+      "name": "DRAM ECC uncorrected",
+      "metric": "ecc_uncorrected",
+      "op": "eq",
+      "expected": 0,
+      "priority": "P0"
+    },
+    {
+      "id": "TC-006",
+      "name": "PCIe enumeration",
+      "metric": "pcie_count",
+      "op": "ge",
+      "expected": 4,
+      "priority": "P0"
+    },
+    {
+      "id": "TC-007",
+      "name": "Storage capacity",
+      "metric": "disk_total_gib",
+      "op": "ge",
+      "expected": 100,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-008",
+      "name": "Storage free space",
+      "metric": "disk_free_gib",
+      "op": "ge",
+      "expected": 50,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-009",
+      "name": "Storage health",
+      "metric": "storage_health",
+      "op": "eq",
+      "expected": "PASS",
+      "priority": "P1"
+    },
+    {
+      "id": "TC-010",
+      "name": "Network interface detection",
+      "metric": "network_count",
+      "op": "ge",
+      "expected": 1,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-011",
+      "name": "Local link carrier",
+      "metric": "network_carrier",
+      "op": "eq",
+      "expected": true,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-012",
+      "name": "BIOS version",
+      "metric": "bios_version",
+      "op": "contains",
+      "expected": "4.2",
+      "priority": "P1"
+    },
+    {
+      "id": "TC-013",
+      "name": "Firmware vendor",
+      "metric": "firmware_vendor",
+      "op": "contains",
+      "expected": "Demo",
+      "priority": "P1"
+    },
+    {
+      "id": "TC-014",
+      "name": "CPU temperature",
+      "metric": "temperature_c",
+      "op": "le",
+      "expected": 80,
+      "priority": "P0",
+      "retries": 1,
+      "description": "Preserve both attempts when the thermal threshold is exceeded."
+    },
+    {
+      "id": "TC-015",
+      "name": "Fan rotation",
+      "metric": "fan_rpm",
+      "op": "ge",
+      "expected": 400,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-016",
+      "name": "Uptime",
+      "metric": "uptime_s",
+      "op": "ge",
+      "expected": 60,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-017",
+      "name": "Kernel release",
+      "metric": "kernel_release",
+      "op": "contains",
+      "expected": "6.",
+      "priority": "P1"
+    },
+    {
+      "id": "TC-018",
+      "name": "Kernel errors",
+      "metric": "kernel_errors",
+      "op": "eq",
+      "expected": 0,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-019",
+      "name": "Host architecture",
+      "metric": "architecture",
+      "op": "eq",
+      "expected": "x86_64",
+      "priority": "P1"
+    },
+    {
+      "id": "TC-020",
+      "name": "BMC connectivity (fixture)",
+      "metric": "bmc_reachable",
+      "op": "eq",
+      "expected": true,
+      "priority": "P1"
+    },
+    {
+      "id": "TC-021",
+      "name": "Redfish state (fixture)",
+      "metric": "redfish_state",
+      "op": "eq",
+      "expected": "Enabled",
+      "priority": "P1"
+    }
+  ]
+}

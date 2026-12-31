@@ -1,0 +1,40 @@
+{
+  "name": "Local Linux evidence smoke",
+  "cases": [
+    {
+      "id": "LS-001",
+      "name": "CPU inventory",
+      "metric": "cpu_cores",
+      "op": "ge",
+      "expected": 1
+    },
+    {
+      "id": "LS-002",
+      "name": "Memory inventory",
+      "metric": "memory_gib",
+      "op": "ge",
+      "expected": 0.25
+    },
+    {
+      "id": "LS-003",
+      "name": "Filesystem inventory",
+      "metric": "disk_total_gib",
+      "op": "ge",
+      "expected": 0.5
+    },
+    {
+      "id": "LS-004",
+      "name": "Kernel release",
+      "metric": "kernel_release",
+      "op": "contains",
+      "expected": "."
+    },
+    {
+      "id": "LS-005",
+      "name": "PCIe inventory when exposed",
+      "metric": "pcie_count",
+      "op": "ge",
+      "expected": 0
+    }
+  ]
+}

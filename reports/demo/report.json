@@ -1,0 +1,468 @@
+{
+  "suite": "Platform bring-up demo",
+  "run_id": "20261231T152103Z-e85fb8e74f",
+  "time_utc": "2026-12-31T15:21:03.366929+00:00",
+  "mode": "mock",
+  "duration_s": 0.0,
+  "note": "Execution mode: mock. Pass rate = PASS / (PASS + FAIL). ERROR, SKIP and UNKNOWN remain visible. The mock adapter supplies simulated observations.",
+  "summary": {
+    "total": 21,
+    "PASS": 19,
+    "FAIL": 1,
+    "SKIP": 0,
+    "ERROR": 0,
+    "UNKNOWN": 1,
+    "pass_rate": "95.0%"
+  },
+  "rows": [
+    {
+      "id": "TC-001",
+      "name": "CPU detection",
+      "metric": "cpu_model",
+      "priority": "P1",
+      "description": "",
+      "operator": "contains",
+      "expected": "Validation",
+      "actual": "Synthetic Validation CPU",
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": "Synthetic Validation CPU",
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-002",
+      "name": "CPU core count",
+      "metric": "cpu_cores",
+      "priority": "P1",
+      "description": "",
+      "operator": "ge",
+      "expected": 16,
+      "actual": 32,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 32,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.01
+        }
+      ]
+    },
+    {
+      "id": "TC-003",
+      "name": "Memory capacity",
+      "metric": "memory_gib",
+      "priority": "P0",
+      "description": "",
+      "operator": "ge",
+      "expected": 64,
+      "actual": 128,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 128,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-004",
+      "name": "Available memory",
+      "metric": "memory_available_gib",
+      "priority": "P1",
+      "description": "",
+      "operator": "ge",
+      "expected": 8,
+      "actual": 64,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 64,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-005",
+      "name": "DRAM ECC uncorrected",
+      "metric": "ecc_uncorrected",
+      "priority": "P0",
+      "description": "",
+      "operator": "eq",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 0,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-006",
+      "name": "PCIe enumeration",
+      "metric": "pcie_count",
+      "priority": "P0",
+      "description": "",
+      "operator": "ge",
+      "expected": 4,
+      "actual": 12,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 12,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-007",
+      "name": "Storage capacity",
+      "metric": "disk_total_gib",
+      "priority": "P1",
+      "description": "",
+      "operator": "ge",
+      "expected": 100,
+      "actual": 930,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 930,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-008",
+      "name": "Storage free space",
+      "metric": "disk_free_gib",
+      "priority": "P1",
+      "description": "",
+      "operator": "ge",
+      "expected": 50,
+      "actual": 170,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 170,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-009",
+      "name": "Storage health",
+      "metric": "storage_health",
+      "priority": "P1",
+      "description": "",
+      "operator": "eq",
+      "expected": "PASS",
+      "actual": "PASS",
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": "PASS",
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-010",
+      "name": "Network interface detection",
+      "metric": "network_count",
+      "priority": "P1",
+      "description": "",
+      "operator": "ge",
+      "expected": 1,
+      "actual": 2,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 2,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-011",
+      "name": "Local link carrier",
+      "metric": "network_carrier",
+      "priority": "P1",
+      "description": "",
+      "operator": "eq",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": true,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-012",
+      "name": "BIOS version",
+      "metric": "bios_version",
+      "priority": "P1",
+      "description": "",
+      "operator": "contains",
+      "expected": "4.2",
+      "actual": "Demo 4.2.1",
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": "Demo 4.2.1",
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-013",
+      "name": "Firmware vendor",
+      "metric": "firmware_vendor",
+      "priority": "P1",
+      "description": "",
+      "operator": "contains",
+      "expected": "Demo",
+      "actual": "Demo Platform",
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": "Demo Platform",
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-014",
+      "name": "CPU temperature",
+      "metric": "temperature_c",
+      "priority": "P0",
+      "description": "Preserve both attempts when the thermal threshold is exceeded.",
+      "operator": "le",
+      "expected": 80,
+      "actual": 87,
+      "status": "FAIL",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "FAIL",
+          "actual": 87,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        },
+        {
+          "attempt": 2,
+          "status": "FAIL",
+          "actual": 87,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-015",
+      "name": "Fan rotation",
+      "metric": "fan_rpm",
+      "priority": "P1",
+      "description": "",
+      "operator": "ge",
+      "expected": 400,
+      "actual": null,
+      "status": "UNKNOWN",
+      "evidence": "Adapter returned no observation",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "UNKNOWN",
+          "actual": null,
+          "evidence": "Adapter returned no observation",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-016",
+      "name": "Uptime",
+      "metric": "uptime_s",
+      "priority": "P1",
+      "description": "",
+      "operator": "ge",
+      "expected": 60,
+      "actual": 920,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 920,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-017",
+      "name": "Kernel release",
+      "metric": "kernel_release",
+      "priority": "P1",
+      "description": "",
+      "operator": "contains",
+      "expected": "6.",
+      "actual": "6.8.0-demo",
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": "6.8.0-demo",
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-018",
+      "name": "Kernel errors",
+      "metric": "kernel_errors",
+      "priority": "P1",
+      "description": "",
+      "operator": "eq",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": 0,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-019",
+      "name": "Host architecture",
+      "metric": "architecture",
+      "priority": "P1",
+      "description": "",
+      "operator": "eq",
+      "expected": "x86_64",
+      "actual": "x86_64",
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": "x86_64",
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-020",
+      "name": "BMC connectivity (fixture)",
+      "metric": "bmc_reachable",
+      "priority": "P1",
+      "description": "",
+      "operator": "eq",
+      "expected": true,
+      "actual": true,
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": true,
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    },
+    {
+      "id": "TC-021",
+      "name": "Redfish state (fixture)",
+      "metric": "redfish_state",
+      "priority": "P1",
+      "description": "",
+      "operator": "eq",
+      "expected": "Enabled",
+      "actual": "Enabled",
+      "status": "PASS",
+      "evidence": "Predicate evaluated",
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "actual": "Enabled",
+          "evidence": "Predicate evaluated",
+          "duration_ms": 0.0
+        }
+      ]
+    }
+  ],
+  "interrupted": false
+}
