@@ -1,6 +1,6 @@
 # Hardware Test Automation Framework
 
-A declarative Python runner for platform bring-up and regression evidence. It validates JSON suites, runs hardware assertions through an adapter, preserves every retry and exports a browser dashboard, CSV, JSON and JUnit XML. Part of David Chu's hardware validation portfolio. AI-assisted development.
+A declarative Python runner for platform bring-up and regression evidence. It validates JSON suites, runs hardware assertions through an adapter, preserves every retry and exports a browser dashboard, CSV, JSON and JUnit XML.
 
 - [English hiring brief](docs/Hardware_Test_Automation_Framework_Portfolio.pdf)
 - [Engineering guide and traceability](docs/engineering.md) · [Test evidence](docs/test-results.md)
